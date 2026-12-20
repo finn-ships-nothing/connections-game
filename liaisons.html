@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Liaisons</title>
+<!-- <title>Liaisons</title> -->
 </head>
 <body>
 <!-- ===== EDUBLOGS: COPY EVERYTHING FROM THIS LINE ===== -->
@@ -32,6 +32,12 @@ Enjeux traités dans le deuxième comité d’ESMONU : REPRÉSENTATION, VILLES, 
 Tu peux le trouver facilement dans la France, mais pas au Québec : AZERTY, PANNEAU STOP, PARKING, LYCÉE
 Premier mot dans les titres des chansons joués au concert d’hiver : TRAIN, FILLE, TOI, LINUS
 
+=== 2026-12-20
+Alliages de métals : ACIER, BRONZE, LAITON, INOX
+Matériels à la base des outils dans Minecraft : NETHERITE, CUIVRE, FER, PIERRE
+Pierres de naissance : GRENAT, ÉMERAUDE, RUBIS, AMÉTHYSTE
+Types de verres : OBSIDIENNE, BOROSILICATE, TRINITITE, FULGURITE
+
 </script>
 <style>
 #liaisons{max-width:560px;margin:0 auto;padding:16px 8px;box-sizing:border-box;background:#fff;color:#14213d;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center;line-height:1.35}
@@ -58,7 +64,7 @@ Premier mot dans les titres des chansons joués au concert d’hiver : TRAIN, FI
 #liaisons button:focus-visible{outline:3px solid #f97316;outline-offset:2px}
 #liaisons .cc-errors{margin-top:12px;padding:10px;text-align:left;font-size:13px;color:#7f1d1d;background:#fee2e2;border-radius:6px}
 </style>
-<div class="cc-app">Loading the puzzle... (If this never changes, this site is blocking scripts.)</div>
+<div class="cc-app">Chargement du puzzle... (Si ceci prends plus que 15 secondes, il y a probablement un problème.)</div>
 <script>
 (function () {
   "use strict";
@@ -104,7 +110,7 @@ Premier mot dans les titres des chansons joués au concert d’hiver : TRAIN, FI
       var words = line.slice(colon + 1).split(",").map(function (w) { return w.trim().toUpperCase(); }).filter(Boolean);
       if (colon < 1 || words.length !== 4) {
         current.bad = true;
-        errors.push(current.date + ": needs 'Category: and exactly 4 words' -> " + line);
+        errors.push(current.date + ": à besoin de 'Category: et 4 mots exactement' -> " + line);
         return;
       }
       current.groups.push({ name: line.slice(0, colon).trim(), words: words });
@@ -113,12 +119,12 @@ Premier mot dans les titres des chansons joués au concert d’hiver : TRAIN, FI
     return list.filter(function (p) {
       var ok = !p.bad;
       var d = new Date(p.date + "T12:00:00");
-      if (!/^\d{4}-\d{2}-\d{2}$/.test(p.date) || isNaN(d.getTime()) || localDate(d) !== p.date) { errors.push("Bad date: " + p.date); ok = false; }
-      if (seenDates[p.date]) { errors.push("Date used twice: " + p.date); ok = false; }
-      if (p.groups.length !== 4) { errors.push(p.date + ": needs exactly 4 category lines."); ok = false; }
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(p.date) || isNaN(d.getTime()) || localDate(d) !== p.date) { errors.push("Date invalide: " + p.date); ok = false; }
+      if (seenDates[p.date]) { errors.push("Date dupliquée: " + p.date); ok = false; }
+      if (p.groups.length !== 4) { errors.push(p.date + ": à besoin de 4 lignes de mots exactement."); ok = false; }
       var all = wordsOf(p);
       all.forEach(function (w, i) {
-        if (all.indexOf(w) !== i) { errors.push(p.date + ": word used twice: " + w); ok = false; }
+        if (all.indexOf(w) !== i) { errors.push(p.date + ": Mot utilisé 2 fois: " + w); ok = false; }
       });
       if (ok) seenDates[p.date] = true;
       return ok;
@@ -200,7 +206,7 @@ Premier mot dans les titres des chansons joués au concert d’hiver : TRAIN, FI
     var lost = !won && mistakes() >= MAX_MISTAKES;
     app.textContent = "";
     app.appendChild(el("h2", "cc-title", TITLE));
-    app.appendChild(el("p", "cc-sub", "Puzzle pour " + prettyDate(puzzle.date) + ". Trouver 4 groupes de 4."));
+    app.appendChild(el("p", "cc-sub", "Puzzle pour le " + prettyDate(puzzle.date) + ". Trouver 4 groupes de 4."));
     if (SHOW_PAST_PUZZLES && live.length > 1) {
       var picker = el("select");
       picker.setAttribute("aria-label", "Choose a puzzle");
@@ -224,7 +230,7 @@ Premier mot dans les titres des chansons joués au concert d’hiver : TRAIN, FI
       app.appendChild(box);
     });
     if (won || lost) {
-      var end = won ? "You solved it with " + mistakes() + (mistakes() === 1 ? " mistake." : " mistakes.") : "Out of guesses. Here's the solution.";
+      var end = won ? "Vous l'avez résous avec " + mistakes() + (mistakes() === 1 ? " erreur." : " erreurs.") : "Aucun essai restant. Voici la solution.";
       app.appendChild(el("p", "cc-msg", end));
     } else {
       var grid = el("div", "cc-grid");
@@ -269,7 +275,7 @@ Premier mot dans les titres des chansons joués au concert d’hiver : TRAIN, FI
   }
   function drawErrors() {
     if (!showErrors || !errors.length) return;
-    var box = el("div", "cc-errors", "Puzzle list problems (readers don't see this box):");
+    var box = el("div", "cc-errors", "ERREURS DANS DES PUZZLES:");
     errors.forEach(function (e) { box.appendChild(el("div", "", e)); });
     app.appendChild(box);
   }
