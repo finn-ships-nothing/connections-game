@@ -33,10 +33,23 @@ Tu peux le trouver facilement dans la France, mais pas au Québec : AZERTY, PANN
 Premier mot dans les titres des chansons joués au concert d’hiver : TRAIN, FILLE, TOI, LINUS
 
 === 2026-12-20
-Alliages de métals : ACIER, BRONZE, LAITON, INOX
-Matériels à la base des outils dans Minecraft : NETHERITE, CUIVRE, FER, PIERRE
-Pierres de naissance : GRENAT, ÉMERAUDE, RUBIS, AMÉTHYSTE
+Alliages de métaux : ACIER, BRONZE, LAITON, INOX
+Matériaux à la base des outils dans Minecraft : NETHERITE, CUIVRE, FER, PIERRE
+Pierres de naissance : TOPAZ, ÉMERAUDE, RUBIS, AMÉTHYSTE
 Types de verres : OBSIDIENNE, BOROSILICATE, TRINITITE, FULGURITE
+
+=== 2026-12-21
+Poissons : SAUMON, MORUE, FLÉTAN, TRUITE
+Ayant deux pieds : POULET, HUMAIN, KANGOUROU, ÉMEU
+Ayant quatre pieds : CHAISE, VACHE, TABLE, CHAT
+Noms culinaires pour des viandes : BŒUF, VEAU, PORC, VOLAILLE
+
+# Congé d'hiver termine
+#=== 2027-01-04
+#Catégorie1 : MOT1.1, MOT1.2, MOT1.3, MOT1.4
+#Catégorie2 : MOT2.1, MOT2.2, MOT2.3, MOT2.4
+#Catégorie3 : MOT3.1, MOT3.2, MOT3.3, MOT3.4
+#Catégorie4 : MOT4.1, MOT4.2, MOT4.3, MOT4.4
 
 </script>
 <style>
@@ -48,7 +61,7 @@ Types de verres : OBSIDIENNE, BOROSILICATE, TRINITITE, FULGURITE
 #liaisons .cc-group{margin:0 0 6px;padding:12px 8px;border-radius:10px;color:#fff}
 #liaisons .cc-group strong{display:block;font-size:16px;color:#fff;text-transform:uppercase}
 #liaisons .cc-group span{font-size:14px}
-#liaisons .cc-c0{background:#b7c068}
+#liaisons .cc-c0{background:#a4ad50}
 #liaisons .cc-c1{background:#1d4ed8}
 #liaisons .cc-c2{background:#1b8836}
 #liaisons .cc-c3{background:#DE4561}
@@ -205,8 +218,8 @@ Types de verres : OBSIDIENNE, BOROSILICATE, TRINITITE, FULGURITE
     var won = found.length === 4;
     var lost = !won && mistakes() >= MAX_MISTAKES;
     app.textContent = "";
-    app.appendChild(el("h2", "cc-title", TITLE));
-    app.appendChild(el("p", "cc-sub", "Puzzle pour le " + prettyDate(puzzle.date) + ". Trouver 4 groupes de 4."));
+    // app.appendChild(el("h2", "cc-title", TITLE)); - Edublogs a déja son propre titre pour la pagerr
+    app.appendChild(el("p", "cc-sub", "Puzzle pour le " + prettyDate(puzzle.date) + ". Trouvez 4 groupes de 4."));
     if (SHOW_PAST_PUZZLES && live.length > 1) {
       var picker = el("select");
       picker.setAttribute("aria-label", "Choose a puzzle");
