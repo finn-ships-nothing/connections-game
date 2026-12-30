@@ -1,0 +1,67 @@
+# ===== ENGLISH =====
+# ADD YOUR PUZZLES HERE
+#
+# Each puzzle starts with === and the date it goes live (YEAR-MONTH-DAY).
+# It stays up until the next puzzle's date, so it can last a day, a week, etc.
+# Then 4 lines, EASIEST group first:   Category name: WORD, WORD, WORD, WORD
+# Lines starting with # are ignored. Order of the puzzles doesn't matter.
+#
+# ===== FRANÇAIS =====
+# AJOUTER VOS PUZZLES IÇI
+#
+# Chaque puzzle commence avec === et la date sur laquelle il sera publié (AAAA-MM-JJ).
+# Ensuite 4 lignes. Une pour chaque catégorie du plus facile au plus difficile.
+# Le format est: "Nom de catégorie : MOT1, MOT2, MOT3, MOT4"
+# Le puzzle le plus récent sera disponible sur le site. La durée dépend la date du prochain.
+# Les # indiquent des commentaires. L'ordre des puzzles n'est pas important.
+
+=== 2026-12-18
+Mots qui ont un Q pas de U : COQ, CINQ, QWERTY, NASDAQ
+Enjeux traités dans le deuxième comité d’ESMONU : REPRÉSENTATION, VILLES, JEUNES, CLIMAT
+Tu peux le trouver facilement dans la France, mais pas au Québec : AZERTY, PANNEAU STOP, PARKING, LYCÉE
+Premier mot dans les titres des chansons joués au concert d’hiver : TRAIN, FILLE, TOI, LINUS
+
+=== 2026-12-20
+Alliages de métaux : ACIER, BRONZE, LAITON, INOX
+Matériaux à la base des outils dans Minecraft : NETHERITE, CUIVRE, FER, PIERRE
+Pierres de naissance : TOPAZ, ÉMERAUDE, RUBIS, AMÉTHYSTE
+Types de verres : OBSIDIENNE, BOROSILICATE, TRINITITE, FULGURITE
+
+=== 2026-12-21
+Poissons : SAUMON, MORUE, FLÉTAN, TRUITE
+Ayant deux pieds : POULET, HUMAIN, KANGOUROU, ÉMEU
+Ayant quatre pieds : CHAISE, VACHE, TABLE, CHAT
+Noms culinaires pour des viandes : BŒUF, VEAU, PORC, VOLAILLE
+
+=== 2026-12-28
+Divinités olympiennes : APOLLON, ARTÉMIS, HERMÈS, APHRODITE
+Lunes célèbres : TITAN, EUROPE, CALLISTO, LA LUNE
+Régions des États-Unis : NOUVELLE-ANGLETERRE, LES APPALACHES, GRANDES PLAINES, MOJAVE
+Gares ferroviaires à Paris : NORD, EST, LYON, MONTPARNASSE
+
+# Congé d'hiver termine
+=== 2027-01-04
+Chaussure : BASKET, GODASSE, SOULIER, MOCASSIN
+Noms d'anciens Premier Ministres du parti Libéral : LAURIER, ST. LAURENT, PEARSON, CHRÉTIEN
+# Beaucoup d'options pour le prochain! Voici quelques unes: POUCE, LIVRE, YARD, MILE, ONCE, ACRE, STONE
+Unités de mesure impériales : LIVRE, YARD, POUCE, STONE
+Équipes sportives professionelles canadiennes : TEMPO, CANADIENS, CHARGE, RAPTORS
+
+=== 2027-01-05
+Forment de l'écriture : MINE, ENCRE, CRAIE, TONER
+Types d'ours : PANDA, BRUN, NOIR, POLAIRE
+Cours de technologie de _________ en Ontario : COMMUNICATIONS, DESIGN, CONSTRUCTION, SYSTÈMES INFORMATIQUES
+Une loi : RÈGLE, CODE, ACTE, CHARTE
+
+# Jour de l'assemblée où le jeux est annoncé!!!
+=== 2027-01-06
+Année ______ : FISCALE, SABBATIQUE, SCOLAIRE, CALENDAIRE
+Prise de parole : DISCOURS, PROCLAMATION, EXPOSÉ, ALLOCUTION
+Noms qui sont également des verbes : DÎNER, SAVOIR, ÊTRE, POUVOIR
+Verbes qui se conjugent avec l'auxiliaire être : ALLER, MONTER, ENTRER, ARRIVER
+
+#=== 2027-01-07
+#Catégorie1 : MOT1.1, MOT1.2, MOT1.3, MOT1.4
+#Catégorie2 : MOT2.1, MOT2.2, MOT2.3, MOT2.4
+#Catégorie3 : MOT3.1, MOT3.2, MOT3.3, MOT3.4
+#Catégorie4 : MOT4.1, MOT4.2, MOT4.3, MOT4.4
