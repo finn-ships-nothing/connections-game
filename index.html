@@ -31,7 +31,9 @@
 #liaisons button:focus-visible{outline:3px solid #f97316;outline-offset:2px}
 #liaisons .cc-errors{margin-top:12px;padding:10px;text-align:left;font-size:13px;color:#7f1d1d;background:#fee2e2;border-radius:6px}
 </style>
-<div class="cc-app">Chargement du puzzle... (Si ceci prends plus que 15 secondes, il y a probablement un problème.)</div>
+
+<body>
+<class div="liaisons-jeux">Chargement du puzzle... (Si ceci prends plus que 15 secondes, il y a probablement un problème.)</div>
 <script>
 (function () {
   "use strict";
@@ -41,7 +43,7 @@
   var MAX_MISTAKES = 4;
   var SHOW_PAST_PUZZLES = true;
   // --------------------
-  var root = document.getElementById("liaisons");
+  var root = document.getElementById("liaisons-jeux");
   var app = root.querySelector(".cc-app");
   var errors = [];
   var puzzles = readPuzzles(root.querySelector("#cc-puzzles").textContent);
@@ -268,6 +270,6 @@
   window.addEventListener("resize", fitWords);
 })();
 </script>
-</div>
 </body>
+</div>
 </html>
