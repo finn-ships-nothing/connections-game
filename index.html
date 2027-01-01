@@ -270,7 +270,7 @@ button:focus-visible { outline: 3px solid #f97316; outline-offset: 2px; }
     state.guesses.push(guess);
     var best = biggestMatch(guess);
     if (best === 4) { selected = []; message = "Bien joué!"; }
-    else { message = best === 3 ? "Presque! Un mot ne fait pas partie du groupe." : "Ce n'est pas un groupe."; }
+    else { message = best === 3 ? "Presque! Un mot ne fait pas partie du groupe." : "Aucune liaison"; }
     save();
     draw();
   }

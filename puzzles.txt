@@ -60,6 +60,18 @@ Prise de parole : DISCOURS, PROCLAMATION, EXPOSÉ, ALLOCUTION
 Noms qui sont également des verbes : DÎNER, SAVOIR, ÊTRE, POUVOIR
 Verbes qui se conjugent avec l'auxiliaire être : ALLER, MONTER, ENTRER, ARRIVER
 
+=== 2027-01-07
+Vêtements d'hiver: TUQUE, MITAINE, ÉCHARPE, CACHE-COU
+Lieux à ESMO: BIBLIOTHÈQUE, FOYER, PISTE DE BOWLING, CAFÉTÉRIA
+Ont des touches: PIANO, CLAVIER, CALCULATRICE, TÉLÉPHONE
+« porte-______ » : MONNAIE, CLÉS, PAROLE, MANTEAU
+
+=== 2027-01-08
+Types de bois: PIN, ÉRABLE, CHÊNE, NOYER
+Ont des anneaux: SATURNE, ARBRE, OIGNON, CALMAR
+Composantes d'un vélo: SONNETTE, ROUE, PÉDALES, PIGNON
+Se prononcent comme une lettre: THÉ, QUAI, EAU, HACHE
+
 #=== 2027-01-07
 #Catégorie1 : MOT1.1, MOT1.2, MOT1.3, MOT1.4
 #Catégorie2 : MOT2.1, MOT2.2, MOT2.3, MOT2.4
